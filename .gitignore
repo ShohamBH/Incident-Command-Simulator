@@ -1,0 +1,7 @@
+FIXES.md
+streamlit_log.txt
+.env
+__pycache__/
+*.pyc
+venv/
+*.json
